@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "sniffercostume",
+  "version": "${version}",
+  "name": "Sniffer Costume",
+  "description": "A full wearable sniffer outfit, crafted from sniffer eggs. Four pieces, 24 eggs for the set.",
+  "authors": ["Elduin"],
+  "contact": { "homepage": "https://elduin.org" },
+  "license": "MIT",
+  "icon": "assets/sniffercostume/textures/item/sniffer_helmet.png",
+  "environment": "*",
+  "entrypoints": { "main": ["com.elduin.sniffercostume.SnifferCostume"] },
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

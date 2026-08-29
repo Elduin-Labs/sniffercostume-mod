@@ -1,0 +1,6 @@
+{
+  "layers": {
+    "humanoid": [ { "texture": "sniffercostume:sniffer" } ],
+    "humanoid_leggings": [ { "texture": "sniffercostume:sniffer" } ]
+  }
+}
